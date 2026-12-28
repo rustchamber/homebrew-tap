@@ -1,6 +1,6 @@
 cask "rustchamber" do
-  version "0.5.0"
-  sha256 "401507d02894f8cfd5053eecb3ae3bea774356ed6a67a73da09e11cb33e4442e"
+  version "0.5.1"
+  sha256 "b4143f7e049237331d3102de352ccd7785a40bd9218ba094e3d933b337aa4804"
 
   url "https://github.com/rustchamber/rustchamber/releases/download/v#{version}/RustChamber-#{version}-macos-universal.dmg"
   name "RustChamber"
